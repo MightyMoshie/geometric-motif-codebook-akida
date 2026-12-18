@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data-full/
+results/live_field/
+*.wav
+*.log
+.env

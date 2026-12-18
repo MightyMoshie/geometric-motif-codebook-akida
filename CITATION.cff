@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Geometric Motif Codebook on Akida AKD1500"
+type: software
+authors:
+  - family-names: Panza
+    given-names: Josh
+    affiliation: "Independent Researcher"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-17
+preferred-citation:
+  type: article
+  title: "A Geometric Motif Codebook on Neuromorphic Silicon: Keyword Recognition with a Vector-Quantized Head on an Akida AKD1500"
+  authors:
+    - family-names: Panza
+      given-names: Josh
+  year: 2026
+  doi: 10.5281/zenodo.25364185
+  url: "https://zenodo.org/records/25364185"
